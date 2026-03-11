@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #111111;
+  --accent: #D30B1E;
+  --accent-light: #ff1a30;
+  --muted: #666666;
+  --border: #e5e5e5;
+  --code-bg: #1a1a2e;
+  --code-text: #a8d8a8;
+  --tag-bg: #f3f4f6;
+  --tag-text: #374151;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-accent: var(--accent);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-code-bg: var(--code-bg);
+  --color-code-text: var(--code-text);
+  --color-tag-bg: var(--tag-bg);
+  --color-tag-text: var(--tag-text);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+/* Code snippet styling */
+.code-snippet {
+  background: var(--code-bg);
+  color: var(--code-text);
+  font-family: 'JetBrains Mono', 'Fira Code', 'SF Mono', monospace;
+  font-size: 11px;
+  line-height: 1.5;
+  padding: 16px;
+  border-radius: 8px;
+  overflow: hidden;
+  white-space: pre;
+}
+
+.code-snippet .code-keyword {
+  color: #c792ea;
+}
+
+.code-snippet .code-string {
+  color: #c3e88d;
+}
+
+.code-snippet .code-comment {
+  color: #546e7a;
+}
+
+.code-snippet .code-url {
+  color: #82aaff;
+}
